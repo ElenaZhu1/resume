@@ -6,8 +6,8 @@ This repo hosts a static resume site (`index.html`, `styles.css`). The deploymen
 
 ```mermaid
 flowchart LR
-  A[GitHub (main branch)] -->|Source| B[AWS CodePipeline]
-  B -->|Deploy| C[Amazon S3 (Static Website Bucket)]
+  A["GitHub"] -->|"Source"| B["AWS CodePipeline"]
+  B -->|"Deploy"| C["Amazon S3"]
 ```
 
 - **Source**: GitHub repository branch (e.g., `main`).
